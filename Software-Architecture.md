@@ -1,12 +1,12 @@
 Microservice Architecture (Physical level): Microservices
-•Layer Architecture (Logical level): Patterns of Enterprise Application Architecture (P of EAA)
+Layer Architecture (Logical level): Patterns of Enterprise Application Architecture (P of EAA)
 
 Layer Architecture (Logical level)
-•Presentation Layer (Interface Adapters or Components) •Windows / Devices apps: Universal Windows Platform (UWP)
-•Web UI: IIS, ASP.NET MVC, AngularJS, Bootstrap or Materialize
-•Web Services: WCF RPC / SOAP (obsolete)
-•Web API: ASP.NET Web API, NancyFX (Representation)
-•Window Services: Topshelf
+-- Presentation Layer (Interface Adapters or Components) •Windows / Devices apps: Universal Windows Platform (UWP)
+-- Web UI: IIS, ASP.NET MVC, AngularJS, Bootstrap or Materialize
+-- Web Services: WCF RPC / SOAP (obsolete)
+-- Web API: ASP.NET Web API, NancyFX (Representation)
+-- Window Services: Topshelf
 
 •Service Layer (Use Cases or Modules)
 •Web Services: WCF Contract Interfaces
